@@ -1,0 +1,121 @@
+in the target file byte code is available that is not upload to the GitHub
+if we are adding all the files the target folder will not be added to the GitHub(.gitignore)
+
+which files in the .gitignore those are not included in the GitHub
+
+
+Git Bash Commands
+-----------------
+
+git init : Initialize working tree
+
+git status : display working tree status (staged and
+un-staged)
+
+git add : Add file(s) to staging area
+
+git add <file-name>
+
+git add . : send all files at a time
+
+git commit : Commit staged files to local repo
+
+git commit -m <msg>
+
+git push : publish local commits to central repo
+
+git restore : to unstage + to discard file changes
+
+git pull : to get latest files from the central repository to local repository(it is a dangerous command) 
+by pull command there is a facing conflict
+conflict occur by the git pull command(git conflict problem)-very common problem
+
+git log : to display commit history
+
+git rm : to remove file from local repo	
+
+git rm <file-name>
+
+git rm + git commit + git push : to delete a file from the central repo
+
+Note: After 'git rm' execution we need to execute
+commit and push to delete file from central repo.
+
+git clone : to download central repo to local
+
+git clone <repo-URL>
+
+Ex: https://github.com/ashokitschool/
+01_products_api.git
+
+git pull : download only latest changes from central
+repo to local repo
+
+Note-1: When we use git pull command there is a chance
+of getting conflicts.
+
+Note-2: If 2 developers modify same file and same line
+of data then conflict will occur. We need to resolved
+and we need to commit and push without conflicts.
+
+
+
+What is Git Gui
+
+=> It is a desktop tool to perform git operations
+
+=> Execute below command in working tree to open git gui
+
+
+$ git gui
+
+
+What is .gitignore file ?
+
+=> It is used to specify files and folder to skip from
+git operations.
+
+ex:
+
+. settings
+.classpath
+. project
+
+target/
+
+
+
+Git Branches(what they want that is pushed to the central repository)
+------------
+=>20 developers available in the team
+
+development team => 5 ppl ==> develop branch
+
+research & dev team => 5 ppl ==> r&d branch
+
+bug fixing team => 5 ppl ==> sit branch
+
+prod support => 5 ppl ==> release branch
+
+=> When multiple teams working on same repo then project delivery will become difficult.
+
+=> To make our project delivery process simple, we need to maintain multiple branches in git hub repo.
+
+Note: For every team one git branch is recommended.
+
+=> By using branches, multiple teams can work parallelly.
+
+=> for one repo we create multiple branches will be created.
+
+=> for every repo there will be a default branch is allocated i.e main branch
+
+=> easily manage the code.
+
+=> by using this branches project delivery will be easy.
+
+=> by help of main branch we can create multiple branches.
+
+
+
+
+
